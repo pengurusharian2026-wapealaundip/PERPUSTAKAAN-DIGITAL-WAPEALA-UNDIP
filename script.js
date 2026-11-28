@@ -26,6 +26,13 @@ function showToast(message) {
   window.setTimeout(() => toast.classList.remove("show"), 4000);
 }
 
+// Tampilkan halaman masuk setiap kali website dibuka
+loginDialog.addEventListener("cancel", (event) => {
+  event.preventDefault();
+});
+
+loginDialog.showModal();
+
 // Membuka formulir pengunjung
 openLogin.addEventListener("click", () => {
   loginDialog.showModal();
@@ -85,9 +92,14 @@ visitorForm.addEventListener("submit", async (event) => {
       return;
     }
 
-    loginDialog.close();
-    visitorForm.reset();
-    showToast(`Terima kasih, ${name}. Kunjungan berhasil dicatat.`);
+    // Buka akses perpustakaan setelah data berhasil disimpan
+document.body.classList.add("access-granted");
+
+loginDialog.close();
+
+visitorForm.reset();
+
+showToast(`Selamat datang, ${name}. Silakan menjelajahi perpustakaan.`);
 
   } catch (error) {
     console.error("Connection error:", error);
