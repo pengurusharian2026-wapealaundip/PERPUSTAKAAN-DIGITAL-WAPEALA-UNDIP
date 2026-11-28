@@ -121,3 +121,121 @@ h1, h2, h3, p { margin-top: 0; }
   .site-footer { grid-template-columns: 1fr; }
   .site-footer > p { text-align: left; }
 }
+/* HALAMAN MASUK PERPUSTAKAAN */
+
+body:not(.access-granted) > .site-header,
+body:not(.access-granted) > main,
+body:not(.access-granted) > .site-footer {
+  display: none;
+}
+
+.login-dialog {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: 25px;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(135deg, #00519C 0%, #343439 100%);
+  color: #25262A;
+  overflow-y: auto;
+}
+
+.login-dialog::backdrop {
+  background: transparent;
+}
+
+.login-panel {
+  width: min(100%, 470px);
+  margin: auto;
+  padding: 38px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 20px 60px rgba(0,0,0,.2);
+}
+
+.login-logo {
+  display: block;
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  margin: 0 auto 22px;
+}
+
+.login-panel > .section-kicker,
+.login-panel > h2,
+.login-panel > .dialog-copy {
+  text-align: center;
+}
+
+.login-panel h2 {
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.login-panel h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.login-divider {
+  height: 1px;
+  background: #E7E8EB;
+  margin: 25px 0;
+}
+
+.login-panel label {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.login-panel input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #DADDE1;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.login-panel input:focus {
+  outline: 2px solid #00519C;
+  border-color: #00519C;
+}
+
+.login-panel .privacy-note {
+  line-height: 1.6;
+  margin-top: 18px;
+}
+
+.login-footer {
+  margin: 25px 0 0;
+  text-align: center;
+  color: #6B7078;
+  font-size: 9px;
+  letter-spacing: .12em;
+}
+
+body.access-granted #openLogin {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .login-dialog {
+    padding: 16px;
+  }
+
+  .login-panel {
+    padding: 26px 21px;
+  }
+
+  .login-panel h2 {
+    font-size: 25px;
+  }
+}
