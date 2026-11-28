@@ -109,17 +109,69 @@
   </footer>
 
   <dialog id="loginDialog" class="login-dialog">
-    <form method="dialog" class="dialog-close"><button aria-label="Tutup">×</button></form>
+  <div class="login-panel">
+    <img
+      src="logo-wapeala.png"
+      alt="Logo WAPEALA UNDIP"
+      class="login-logo"
+    >
+
     <p class="section-kicker">SELAMAT DATANG</p>
-    <h2>Masuk ke perpustakaan</h2>
-    <p class="dialog-copy">Isi identitas singkat untuk memulai sesi kunjungan. Tidak perlu membuat akun.</p>
+
+    <h2>Perpustakaan Digital WAPEALA UNDIP</h2>
+
+    <p class="dialog-copy">
+      Ruang literatur, dokumentasi, dan arsip
+      WAPEALA Universitas Diponegoro.
+    </p>
+
+    <div class="login-divider"></div>
+
+    <h3>Masuk ke Perpustakaan</h3>
+
+    <p class="dialog-copy">
+      Silakan isi identitas singkat sebelum mengakses koleksi digital.
+    </p>
+
     <form id="visitorForm">
-      <label>Nama lengkap<input name="visitorName" required maxlength="100" placeholder="Masukkan nama lengkap"></label>
-      <label>Asal institusi / komunitas<input name="institution" required maxlength="120" placeholder="Contoh: Universitas Diponegoro"></label>
-      <p class="privacy-note">Dengan melanjutkan, Anda menyetujui pencatatan nama, institusi, dan waktu kunjungan untuk keperluan administrasi Perpustakaan Digital WAPEALA UNDIP.</p>
-      <button class="button button-red full-button" type="submit">Lanjutkan</button>
+      <label>
+        Nama lengkap
+        <input
+          name="visitorName"
+          type="text"
+          required
+          maxlength="100"
+          placeholder="Masukkan nama lengkap"
+        >
+      </label>
+
+      <label>
+        Asal institusi / komunitas
+        <input
+          name="institution"
+          type="text"
+          required
+          maxlength="120"
+          placeholder="Contoh: Universitas Diponegoro"
+        >
+      </label>
+
+      <p class="privacy-note">
+        Dengan melanjutkan, Anda menyetujui pencatatan nama,
+        institusi, dan waktu kunjungan untuk keperluan
+        administrasi Perpustakaan Digital WAPEALA UNDIP.
+      </p>
+
+      <button class="button button-red full-button" type="submit">
+        Masuk Perpustakaan
+      </button>
     </form>
-  </dialog>
+
+    <p class="login-footer">
+      WAPEALA UNIVERSITAS DIPONEGORO · SEMARANG
+    </p>
+  </div>
+</dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
